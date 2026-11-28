@@ -13,7 +13,7 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 26f8d9cfba86ce95784b7c14fd0d092542169c76
+      ref: e4fe0a4debf3ee25cc20d27bf518846457e58da4
   # Merkezdeki oyunlar (her biri kendi deposunda)
   oyun_xox:
     git:
@@ -260,7 +260,7 @@ dependency_overrides:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 26f8d9cfba86ce95784b7c14fd0d092542169c76
+      ref: e4fe0a4debf3ee25cc20d27bf518846457e58da4
   masa_motoru:
     git:
       url: https://github.com/taktemurr-ops/masa-motoru
