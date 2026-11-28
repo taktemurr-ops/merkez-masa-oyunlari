@@ -42,7 +42,7 @@ dependencies:
   oyun_dama:
     git:
       url: https://github.com/taktemurr-ops/oyun-dama
-      ref: 65c065423d822e2b8ac5c7ed881933a141f49ab3
+      ref: 00e5457e3793f3e5252806b4ca07d00bb123a418
   oyun_turk_damasi:
     git:
       url: https://github.com/taktemurr-ops/oyun-turk-damasi
@@ -264,11 +264,11 @@ dependency_overrides:
   masa_motoru:
     git:
       url: https://github.com/taktemurr-ops/masa-motoru
-      ref: ac16875ef09951e5967719a15e5a89a3ad912555
+      ref: 73879f43c179179a68cb86888c7831874e006335
   kart_motoru:
     git:
       url: https://github.com/taktemurr-ops/kart-motoru
-      ref: aff68158cc33296356977f4d77cc1b8baab3506a
+      ref: ecd62fc29c34bc1729494c48247efb5e5cf2f02c
 
 dev_dependencies:
   flutter_test:
