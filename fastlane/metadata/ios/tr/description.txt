@@ -1,8 +1,8 @@
-Masa Oyunları 53 oyunu ve 38 çeşidi bu uygulama için tasarlanmış tahta ve taşlarla bir araya getiriyor: satranç, dama, go ve reversi gibi strateji klasikleri; tavla, kızma birader ve mangala; okey, 101 okey ve mahjong; langırt ve karambol. Her oyunun kayıtları, görevleri ve başarımları ayrıdır.
+Masa Oyunları 54 oyunu ve 38 çeşidi bu uygulama için tasarlanmış tahta ve taşlarla bir araya getiriyor: satranç, dama, go ve reversi gibi strateji klasikleri; tavla, kızma birader ve mangala; okey, 101 okey ve mahjong; langırt ve karambol. Her oyunun kayıtları, görevleri ve başarımları ayrıdır.
 
 • Strateji klasikleri: Satranç, Dama, Türk Daması, Go, Reversi, Dokuz Taş, Mangala, Hnefatafl, Alquerque, Surakarta, Halma, Çin Daması, Fanorona, Mermer İtme, Duvar Yarışı, Amiral Battı, Çin Satrancı, Kore Satrancı, Japon Satrancı, Satranç Bulmacaları, Kaplan ve Keçiler, Gizli Rütbeler
 • Çizgi ve bağlantı: XOX, Dörtle, Beşleme, Kapmalı Beşleme, Altılı Bağ, Hex, Halka ve Köprü, Noktalar ve Kutular, Köşe Yerleştirme, Kartlı Beşleme
-• Zar ve yarış: Tavla, Kızma Birader, Yılan Merdiven, Zar Beşlisi, Farkle, Yalancı Zarı, Ur Kraliyet Oyunu, Senet, Yut, Paçisi, Emlak Ticareti, Dünya Hâkimiyeti, Yerleşim Kurma, Çini Döşeme
+• Zar ve yarış: Tavla, Kızma Birader, Yılan Merdiven, Zar Beşlisi, Farkle, Yalancı Zarı, Ur Kraliyet Oyunu, Senet, Yut, Paçisi, Emlak Ticareti, Dünya Hâkimiyeti, Yerleşim Kurma, Çini Döşeme, İpek Yolu Tüccarları
 • Taş oyunları: Okey, 101 Okey, Domino, Mahjong, Eşli Domino
 • Beceri oyunları: Langırt, Karambol
 • Çeşit paketleri: Satranç Çeşitleri (10), Dama Çeşitleri (8), Mangala Çeşitleri (8), Tavla Çeşitleri (6), Okey Çeşitleri (3), Mahjong Çeşitleri (3)

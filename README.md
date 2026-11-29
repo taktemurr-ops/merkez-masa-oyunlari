@@ -59,6 +59,7 @@ Masa ailesinin **merkez uygulaması**: aynı ailedeki oyunları tek mağaza uygu
 | Kaplan ve Keçiler | [oyun-kaplan-ve-keciler](https://github.com/taktemurr-ops/oyun-kaplan-ve-keciler) |
 | Gizli Rütbeler | [oyun-gizli-rutbeler](https://github.com/taktemurr-ops/oyun-gizli-rutbeler) |
 | Çini Döşeme | [oyun-cini-doseme](https://github.com/taktemurr-ops/oyun-cini-doseme) |
+| İpek Yolu Tüccarları | [oyun-ipek-yolu-tuccarlari](https://github.com/taktemurr-ops/oyun-ipek-yolu-tuccarlari) |
 | Kartlı Beşleme | [oyun-kartli-besleme](https://github.com/taktemurr-ops/oyun-kartli-besleme) |
 | Eşli Domino | [oyun-domino](https://github.com/taktemurr-ops/oyun-domino) (kip) |
 | Eşli 101 Okey | [oyun-101-okey](https://github.com/taktemurr-ops/oyun-101-okey) (kip) |
