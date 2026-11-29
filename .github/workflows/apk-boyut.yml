@@ -1,0 +1,54 @@
+name: APK boyut ölçümü (geçici, EK6 TV kumanda + AR masa)
+on:
+  push:
+    branches: [ek6-boyut]
+permissions:
+  contents: read
+env:
+  FLUTTER_VERSION: "3.47.9"
+jobs:
+  size:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - run: |
+          pip install pillow==11.0.0
+          python tool/generate_assets.py
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+      - run: |
+          flutter create --platforms=android,ios --org com.gamestudio100 --project-name merkez_masa_oyunlari .
+          python tool/patch_platforms.py
+          python tool/store_flavor.py google --tv-only
+          python tool/platforms_extra.py
+      - name: Ölçüm (A taban, B +TV kumanda, C +TV kumanda +AR)
+        run: |
+          set -e
+          pin() { python3 - "$1" "$2" <<'PY'
+          import re, sys
+          s = open('pubspec.yaml').read()
+          a = s.index('dependency_overrides:')
+          head, tail = s[:a], s[a:]
+          tail = re.sub(r'(studio-core\n\s+ref: )[0-9a-f]+', r'\g<1>' + sys.argv[1], tail)
+          tail = re.sub(r'(masa-motoru\n\s+ref: )[0-9a-f]+', r'\g<1>' + sys.argv[2], tail)
+          open('pubspec.yaml', 'w').write(head + tail)
+          PY
+          }
+          build() {
+            flutter pub get >/dev/null
+            dart run flutter_launcher_icons >/dev/null
+            dart run flutter_native_splash:create >/dev/null
+            flutter build apk --release --split-per-abi --target-platform android-arm64 --obfuscate --split-debug-info=build/symbols >/dev/null
+            stat -c %s build/app/outputs/flutter-apk/app-arm64-v8a-release.apk
+          }
+          pin afb50fc564f65c5590f4f29f035b06479409bff3 355cb7cac018820669d6bd60b7962e35d949431b; A=$(build); echo "BOYUT|A_taban|$A"
+          pin 0f19524cd40b8719fc2170f54ab091929eb344a6 355cb7cac018820669d6bd60b7962e35d949431b; B=$(build); echo "BOYUT|B_tv_kumanda|$B|fark=$((B - A))"
+          pin 0f19524cd40b8719fc2170f54ab091929eb344a6 f481e7cca644d69eb877b8b6c717de7358dddc48; C=$(build); echo "BOYUT|C_tv_ar|$C|fark=$((C - B))"
+          { echo "| derleme | arm64 APK bayt | fark |"; echo "|---|---|---|"; echo "| A taban | $A | |"; echo "| B +TV kumanda | $B | $((B - A)) |"; echo "| C +AR masa | $C | $((C - B)) |"; } >> "$GITHUB_STEP_SUMMARY"
