@@ -59,6 +59,7 @@ void main() {
       'oyun-cini-doseme',
       'oyun-kartli-besleme',
       'oyun-domino-esli',
+      'oyun-101-okey-esli',
     ]);
     expect(all.length, ids.length + 38);
     expect(all.toSet().length, all.length);

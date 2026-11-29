@@ -193,6 +193,7 @@ final hubConfig = HubConfig(
     ciniDosemeConfig,
     kartliBeslemeConfig,
     esliDominoConfig,
+    esli101Config,
   ],
   starters: ['oyun-okey', 'oyun-tavla', 'oyun-langirt'],
   groups: [satrancCesitGroup, damaCesitGroup, mangalaCesitGroup, tavlaCesitGroup, okeyCesitGroup, mahjongCesitGroup],
@@ -256,6 +257,7 @@ final hubConfig = HubConfig(
     'oyun-cini-doseme': GameCover('k4_cini'),
     'oyun-kartli-besleme': GameCover('k4_cardline'),
     'oyun-domino-esli': GameCover('k4_partnerdomino'),
+    'oyun-101-okey-esli': GameCover('rack', label: '10,10,10,11'),
   },
   defaultCover: const GameCover('chess'),
   sections: [
@@ -406,7 +408,7 @@ final hubConfig = HubConfig(
           'Trò chơi quân',
           'Mga larong tile',
         ],
-        ids: ['oyun-okey', 'oyun-101-okey', 'oyun-domino', 'oyun-mahjong', 'oyun-okey-cesitleri', 'oyun-mahjong-cesitleri', 'oyun-domino-esli']),
+        ids: ['oyun-okey', 'oyun-101-okey', 'oyun-domino', 'oyun-mahjong', 'oyun-okey-cesitleri', 'oyun-mahjong-cesitleri', 'oyun-domino-esli', 'oyun-101-okey-esli']),
     HubSection(
         title: [
           'Masa sporları',

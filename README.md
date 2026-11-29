@@ -61,6 +61,7 @@ Masa ailesinin **merkez uygulaması**: aynı ailedeki oyunları tek mağaza uygu
 | Çini Döşeme | [oyun-cini-doseme](https://github.com/taktemurr-ops/oyun-cini-doseme) |
 | Kartlı Beşleme | [oyun-kartli-besleme](https://github.com/taktemurr-ops/oyun-kartli-besleme) |
 | Eşli Domino | [oyun-domino](https://github.com/taktemurr-ops/oyun-domino) (kip) |
+| Eşli 101 Okey | [oyun-101-okey](https://github.com/taktemurr-ops/oyun-101-okey) (kip) |
 
 Test APK: https://github.com/taktemurr-ops/merkez-masa-oyunlari/releases/download/test/merkez-masa-oyunlari.apk
 

@@ -198,7 +198,7 @@ dependencies:
   oyun_101_okey:
     git:
       url: https://github.com/taktemurr-ops/oyun-101-okey
-      ref: 77d4511423edcbb5a2044243797027af8ab4eb7c
+      ref: 17639498f5771d674ff115a29dbcc6b41eef19ba
   oyun_domino:
     git:
       url: https://github.com/taktemurr-ops/oyun-domino
@@ -264,11 +264,11 @@ dependency_overrides:
   masa_motoru:
     git:
       url: https://github.com/taktemurr-ops/masa-motoru
-      ref: 1cc6235c0f72ae8cded6eb59655c7d0b12aef3d5
+      ref: d01ac296ca8d49d477f21af8a7f2523278c3a406
   kart_motoru:
     git:
       url: https://github.com/taktemurr-ops/kart-motoru
-      ref: aabe30a00c2c9869b9e6b54f04db67ddee8b620e
+      ref: aa84af5aa8dfc0d781df672e2b07a1bd73c6dd93
 
 dev_dependencies:
   flutter_test:
