@@ -243,6 +243,10 @@ dependencies:
     git:
       url: https://github.com/taktemurr-ops/oyun-cini-doseme
       ref: 2f712fe90232d99cf8b758e9c8fdb492a6173415
+  oyun_ipek_yolu_tuccarlari:
+    git:
+      url: https://github.com/taktemurr-ops/oyun-ipek-yolu-tuccarlari
+      ref: fb97431889abeb965a443e77cb87425ca5f3236e
   oyun_kartli_besleme:
     git:
       url: https://github.com/taktemurr-ops/oyun-kartli-besleme
@@ -264,7 +268,7 @@ dependency_overrides:
   masa_motoru:
     git:
       url: https://github.com/taktemurr-ops/masa-motoru
-      ref: d01ac296ca8d49d477f21af8a7f2523278c3a406
+      ref: ad4913bb8741f0d05698fef5879b5838fd0fdaef
   kart_motoru:
     git:
       url: https://github.com/taktemurr-ops/kart-motoru

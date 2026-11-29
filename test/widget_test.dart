@@ -57,6 +57,7 @@ void main() {
       'oyun-kaplan-ve-keciler',
       'oyun-gizli-rutbeler',
       'oyun-cini-doseme',
+      'oyun-ipek-yolu-tuccarlari',
       'oyun-kartli-besleme',
       'oyun-domino-esli',
       'oyun-101-okey-esli',

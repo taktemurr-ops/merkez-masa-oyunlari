@@ -57,6 +57,7 @@ import 'package:oyun_yerlesim_kurma/oyun_yerlesim_kurma.dart';
 import 'package:oyun_yilan_merdiven/oyun_yilan_merdiven.dart';
 import 'package:oyun_yut/oyun_yut.dart';
 import 'package:oyun_zar_beslisi/oyun_zar_beslisi.dart';
+import 'package:oyun_ipek_yolu_tuccarlari/oyun_ipek_yolu_tuccarlari.dart';
 import 'package:studio_core/app/approved_hub.dart';
 import 'package:studio_core/app/hub.dart';
 
@@ -194,10 +195,12 @@ final hubConfig = HubConfig(
     kartliBeslemeConfig,
     esliDominoConfig,
     esli101Config,
+    ipekYoluConfig,
   ],
   starters: ['oyun-okey', 'oyun-tavla', 'oyun-langirt'],
   groups: [satrancCesitGroup, damaCesitGroup, mangalaCesitGroup, tavlaCesitGroup, okeyCesitGroup, mahjongCesitGroup],
   covers: const {
+    'oyun-ipek-yolu-tuccarlari': GameCover('ek6silk'),
     'oyun-101-okey': GameCover('mc_101okey'),
     'oyun-alquerque': GameCover('mc_alquerque'),
     'oyun-altili-bag': GameCover('mc_altilibag'),
@@ -371,7 +374,7 @@ final hubConfig = HubConfig(
           'Xúc xắc và đua',
           'Dice at karera',
         ],
-        ids: ['oyun-tavla', 'oyun-tavla-cesitleri', 'oyun-kizma-birader', 'oyun-yilan-merdiven', 'oyun-zar-beslisi', 'oyun-farkle', 'oyun-yalanci-zari', 'oyun-ur', 'oyun-senet', 'oyun-yut', 'oyun-pacisi', 'oyun-emlak-ticareti', 'oyun-dunya-hakimiyeti', 'oyun-yerlesim-kurma', 'oyun-cini-doseme']),
+        ids: ['oyun-tavla', 'oyun-tavla-cesitleri', 'oyun-kizma-birader', 'oyun-yilan-merdiven', 'oyun-zar-beslisi', 'oyun-farkle', 'oyun-yalanci-zari', 'oyun-ur', 'oyun-senet', 'oyun-yut', 'oyun-pacisi', 'oyun-emlak-ticareti', 'oyun-dunya-hakimiyeti', 'oyun-yerlesim-kurma', 'oyun-cini-doseme', 'oyun-ipek-yolu-tuccarlari']),
     HubSection(
         title: [
           'Taş oyunları',

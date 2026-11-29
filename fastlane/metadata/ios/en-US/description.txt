@@ -1,8 +1,8 @@
-Board Games brings together 53 games and 38 variants with boards and pieces designed for this app: strategy classics such as chess, draughts, go and reversi; backgammon, Don't Get Angry and mancala; okey, 101 okey and mahjong; table football and carrom. Every game keeps its own progress, missions and achievements.
+Board Games brings together 54 games and 38 variants with boards and pieces designed for this app: strategy classics such as chess, draughts, go and reversi; backgammon, Don't Get Angry and mancala; okey, 101 okey and mahjong; table football and carrom. Every game keeps its own progress, missions and achievements.
 
 • Strategy classics: Chess, Checkers, Turkish Draughts, Go, Reversi, Nine Men's Morris, Mangala, Hnefatafl, Alquerque, Surakarta, Halma, Chinese Checkers, Fanorona, Marble Push, Wall Race, Sea Battle, Chinese Chess, Korean Chess, Japanese Chess, Chess Puzzles, Tigers and Goats, Hidden Ranks
 • Lines and connections: Noughts & Crosses, Four in a Row, Five in a Row, Five & Capture, Six in a Row, Hex, Rings & Bridges, Dots and Boxes, Corner to Corner, Card Five
-• Dice and racing: Backgammon, Don't Get Angry, Snakes & Ladders, Five Dice, Farkle, Liar's Dice, Royal Game of Ur, Senet, Yut, Pachisi, Property Trade, World Domination, Island Settlements, Tile Mosaic
+• Dice and racing: Backgammon, Don't Get Angry, Snakes & Ladders, Five Dice, Farkle, Liar's Dice, Royal Game of Ur, Senet, Yut, Pachisi, Property Trade, World Domination, Island Settlements, Tile Mosaic, Silk Road Traders
 • Tile games: Okey, 101 Okey, Dominoes, Mahjong, Partner Dominoes
 • Skill games: Table Football, Carrom
 • Variant packs: Chess Variety (10), Draughts Variety (8), Sowing Games (8), Backgammon Variety (6), Okey Variants (3), Mahjong Variants (3)
