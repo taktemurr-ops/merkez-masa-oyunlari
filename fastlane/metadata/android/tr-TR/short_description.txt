@@ -1,1 +1,1 @@
-53 masa oyunu tek uygulamada: satranç, dama, tavla, mangala ve fazlası!
+Satranç, tavla, okey, 101, mangala, go: 53 masa oyunu tek uygulamada.

@@ -1,4 +1,4 @@
-Board Games brings 53 board games and 38 variants together in one app, with our own board and piece design. Strategy classics like chess and draughts, backgammon and dice games, mancala and quick games; every game keeps its own progress, missions and achievements.
+Board Games brings together 53 games and 38 variants with boards and pieces designed for this app: strategy classics such as chess, draughts, go and reversi; backgammon, Don't Get Angry and mancala; okey, 101 okey and mahjong; table football and carrom. Every game keeps its own progress, missions and achievements.
 
 • Strategy classics: Chess, Checkers, Turkish Draughts, Go, Reversi, Nine Men's Morris, Mangala, Hnefatafl, Alquerque, Surakarta, Halma, Chinese Checkers, Fanorona, Marble Push, Wall Race, Sea Battle, Chinese Chess, Korean Chess, Japanese Chess, Chess Puzzles, Tigers and Goats, Hidden Ranks
 • Lines and connections: Noughts & Crosses, Four in a Row, Five in a Row, Five & Capture, Six in a Row, Hex, Rings & Bridges, Dots and Boxes, Corner to Corner, Card Five
@@ -8,12 +8,12 @@ Board Games brings 53 board games and 38 variants together in one app, with our 
 • Variant packs: Chess Variety (10), Draughts Variety (8), Sowing Games (8), Backgammon Variety (6), Okey Variants (3), Mahjong Variants (3)
 
 Highlights
-• 100,000 levels per game; openings and rival strength grow step by step, and every level is checked by a strong AI.
-• Ten difficulty steps: relaxed early levels, master rivals later.
-• Hints and undo; in dice games the dice roll automatically.
-• Daily and weekly levels, missions, achievements and 33 languages.
-• Plays offline on phones, tablets and the web.
-• Step-by-step tutorials with a coached practice hand for Okey, 101 Okey and Mahjong (Riichi, Classic, Hong Kong).
-• No gambling, betting or 18+ content; dice are just part of the game.
+• 100,000 levels per game; openings and rival strength grow level by level, and a computer playthrough checks that every level can be won.
+• Ten difficulty steps: easy-going rivals at first, expert players at the end.
+• Step-by-step lessons and a coached practice hand for Okey, 101 Okey and Mahjong (Riichi, Classic, Hong Kong).
+• Hints and undo; dice games roll the dice for you.
+• Daily and weekly levels, missions and achievements; 33 languages.
+• Offline on phones, tablets and the web.
+• No gambling, betting or 18+ content; dice are for play only.
 
-Purchases (such as removing ads) apply to every game in the app.
+Purchases such as ad removal cover every game in the app.

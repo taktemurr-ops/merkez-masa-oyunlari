@@ -1,4 +1,4 @@
-Masa Oyunları, 53 masa oyununu ve 38 çeşidi stüdyonun kendine özgü tahta ve taş tasarımıyla tek uygulamada toplar. Satranç ve dama gibi strateji klasikleri, tavla ve zar oyunları, mangala ve hızlı oyunlar; her oyunun kendi kayıtları, görevleri ve başarımları vardır.
+Masa Oyunları 53 oyunu ve 38 çeşidi bu uygulama için tasarlanmış tahta ve taşlarla bir araya getiriyor: satranç, dama, go ve reversi gibi strateji klasikleri; tavla, kızma birader ve mangala; okey, 101 okey ve mahjong; langırt ve karambol. Her oyunun kayıtları, görevleri ve başarımları ayrıdır.
 
 • Strateji klasikleri: Satranç, Dama, Türk Daması, Go, Reversi, Dokuz Taş, Mangala, Hnefatafl, Alquerque, Surakarta, Halma, Çin Daması, Fanorona, Mermer İtme, Duvar Yarışı, Amiral Battı, Çin Satrancı, Kore Satrancı, Japon Satrancı, Satranç Bulmacaları, Kaplan ve Keçiler, Gizli Rütbeler
 • Çizgi ve bağlantı: XOX, Dörtle, Beşleme, Kapmalı Beşleme, Altılı Bağ, Hex, Halka ve Köprü, Noktalar ve Kutular, Köşe Yerleştirme, Kartlı Beşleme
@@ -8,12 +8,12 @@ Masa Oyunları, 53 masa oyununu ve 38 çeşidi stüdyonun kendine özgü tahta v
 • Çeşit paketleri: Satranç Çeşitleri (10), Dama Çeşitleri (8), Mangala Çeşitleri (8), Tavla Çeşitleri (6), Okey Çeşitleri (3), Mahjong Çeşitleri (3)
 
 Öne çıkanlar
-• Oyun başına 100.000 bölüm; açılışlar ve rakip gücü adım adım artar, her bölüm güçlü yapay zekâyla denetlenir.
-• On zorluk basamağı: ilk bölümlerde rahat, ileride usta rakipler.
-• İpucu ve geri al; zar oyunlarında zarlar otomatik atılır.
-• Günlük ve haftalık bölümler, görevler, başarımlar ve 33 dil.
-• İnternetsiz oynanır; telefon, tablet ve webde çalışır.
-• Okey, 101 Okey ve Mahjong (Riichi, Klasik, Hong Kong) için adım adım öğretici dersler ve koçlu alıştırma eli.
-• Kumar, bahis veya 18+ içerik yoktur; zarlar yalnızca oyun içindir.
+• Oyun başına 100.000 bölüm; açılışlar ve rakibin gücü bölüm bölüm artar, her bölümün kazanılabildiği bilgisayarla oynanarak kontrol edilir.
+• On zorluk basamağı: başta rahat rakipler, sonda usta oyuncular.
+• Okey, 101 Okey ve Mahjong (Riichi, Klasik, Hong Kong) için adım adım dersler ve koçlu alıştırma eli.
+• İpucu ve geri al; zar oyunlarında zar otomatik atılır.
+• Günlük ve haftalık bölümler, görevler, başarımlar; 33 dil.
+• İnternetsiz; telefon, tablet ve web.
+• Kumar, bahis ya da 18+ içerik yok; zarlar yalnızca oyun içindir.
 
-Satın alımlar (ör. reklamsız) uygulamadaki tüm oyunlarda geçerlidir.
+Reklamsız gibi satın alımlar uygulamadaki bütün oyunlarda geçerlidir.
