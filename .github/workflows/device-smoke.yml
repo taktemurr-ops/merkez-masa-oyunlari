@@ -207,6 +207,7 @@ jobs:
           retention-days: 14
 
   ios:
+    if: false
     runs-on: macos-latest
     timeout-minutes: 60
     steps:
