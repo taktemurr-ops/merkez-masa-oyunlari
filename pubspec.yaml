@@ -268,11 +268,11 @@ dependency_overrides:
   masa_motoru:
     git:
       url: https://github.com/taktemurr-ops/masa-motoru
-      ref: 74e6e5a736f727a373e10ed9dc701a62f50e1ee7
+      ref: b2a46bb3c77b45165b92e2577e9efee804472cf9
   kart_motoru:
     git:
       url: https://github.com/taktemurr-ops/kart-motoru
-      ref: 554931f6102068ee765dabd772e6a240da7d8942
+      ref: 6658f6a92a10960f37507c9a7f6e6a968a78870f
 
 dev_dependencies:
   flutter_test:
