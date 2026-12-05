@@ -103,7 +103,7 @@ jobs:
           emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -audio wav -no-boot-anim -camera-back none -feature -Vulkan
           disable-animations: true
           pre-emulator-launch-script: |
-            c="${ANDROID_AVD_HOME:-$HOME/.android/avd}/test.avd/config.ini"; printf 'hw.audioOutput=no\nhw.audioInput=no\n' >> "$c"; grep -E '^hw.audio' "$c"
+            c="${ANDROID_AVD_HOME:-$HOME/.android/avd}/test.avd/config.ini"; sed -i -E '/^hw\.audio(Output|Input)/d' "$c"; printf 'hw.audioOutput=no\nhw.audioInput=no\n' >> "$c"; grep -E '^hw.audio' "$c"; ls "$(dirname "$c")"
           script: bash tool/smoke_android.sh ${{ matrix.profile }}
       # smoke-fix-2911: yalnız altyapı aksaklığı (çıkış 2 / sonuç yazılmadı) yeniden
       # denenir; uygulama çökmesi/ANR/yerleşim hatası ("app: ...") işi düşürür.
@@ -143,7 +143,7 @@ jobs:
           emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -audio wav -no-boot-anim -camera-back none -feature -Vulkan
           disable-animations: true
           pre-emulator-launch-script: |
-            c="${ANDROID_AVD_HOME:-$HOME/.android/avd}/test.avd/config.ini"; printf 'hw.audioOutput=no\nhw.audioInput=no\n' >> "$c"; grep -E '^hw.audio' "$c"
+            c="${ANDROID_AVD_HOME:-$HOME/.android/avd}/test.avd/config.ini"; sed -i -E '/^hw\.audio(Output|Input)/d' "$c"; printf 'hw.audioOutput=no\nhw.audioInput=no\n' >> "$c"; grep -E '^hw.audio' "$c"; ls "$(dirname "$c")"
           script: bash tool/smoke_android.sh ${{ matrix.profile }}-retry
       - name: Classify attempt 2 (${{ matrix.profile }})
         id: cls2
@@ -175,7 +175,7 @@ jobs:
           emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -audio wav -no-boot-anim -camera-back none -feature -Vulkan
           disable-animations: true
           pre-emulator-launch-script: |
-            c="${ANDROID_AVD_HOME:-$HOME/.android/avd}/test.avd/config.ini"; printf 'hw.audioOutput=no\nhw.audioInput=no\n' >> "$c"; grep -E '^hw.audio' "$c"
+            c="${ANDROID_AVD_HOME:-$HOME/.android/avd}/test.avd/config.ini"; sed -i -E '/^hw\.audio(Output|Input)/d' "$c"; printf 'hw.audioOutput=no\nhw.audioInput=no\n' >> "$c"; grep -E '^hw.audio' "$c"; ls "$(dirname "$c")"
           script: bash tool/smoke_android.sh ${{ matrix.profile }}-retry3
       - name: Classify attempt 3 (${{ matrix.profile }})
         id: cls3
@@ -205,7 +205,7 @@ jobs:
           emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -audio wav -no-boot-anim -camera-back none -feature -Vulkan
           disable-animations: true
           pre-emulator-launch-script: |
-            c="${ANDROID_AVD_HOME:-$HOME/.android/avd}/test.avd/config.ini"; printf 'hw.audioOutput=no\nhw.audioInput=no\n' >> "$c"; grep -E '^hw.audio' "$c"
+            c="${ANDROID_AVD_HOME:-$HOME/.android/avd}/test.avd/config.ini"; sed -i -E '/^hw\.audio(Output|Input)/d' "$c"; printf 'hw.audioOutput=no\nhw.audioInput=no\n' >> "$c"; grep -E '^hw.audio' "$c"; ls "$(dirname "$c")"
           script: bash tool/smoke_android.sh ${{ matrix.profile }}-retry4
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: always()
