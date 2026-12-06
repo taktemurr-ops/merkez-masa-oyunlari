@@ -120,10 +120,11 @@ class _Run {
 
   /// Sayfayı kaydırarak [f]'yi görünür yapar.
   Future<bool> reveal(Finder f) async {
-    for (var i = 0; i < 10 && f.evaluate().isEmpty; i++) {
-      final sc = find.byType(Scrollable);
+    // Dikey kaydırılan alan (yatay şeritler değil).
+    final sc = find.byWidgetPredicate((w) => w is Scrollable && w.axisDirection == AxisDirection.down);
+    for (var i = 0; i < 12 && f.hitTestable().evaluate().isEmpty; i++) {
       if (sc.evaluate().isEmpty) break;
-      await t.drag(sc.first, const Offset(0, -300), warnIfMissed: false);
+      await t.drag(sc.last, const Offset(0, -300), warnIfMissed: false);
       await t.pump(const Duration(milliseconds: 200));
     }
     if (f.evaluate().isEmpty) return false;
@@ -260,6 +261,12 @@ class _Run {
       }
       await t.pump(const Duration(milliseconds: 90));
       check('$step #$i');
+      // Oyunun açtığı pencere (ör. kendi duraklat düğmesi) hemen kapatılır:
+      // rastgele dokunuş "Çık"a basıp oyundan çıkmasın.
+      if (play.evaluate().isNotEmpty && find.byType(ModalBarrier).evaluate().length > 1) {
+        closePopups();
+        await t.pump(const Duration(milliseconds: 50));
+      }
       if (i % 5 == 4) {
         // Oyun zamanı da ilerlesin (çarpışma, düşme, süre, rakip hamlesi).
         await settle(ms: 40, pumps: 8);
@@ -370,6 +377,8 @@ void main() {
               if (!await run.until(run.result, maxMs: 6000)) {
                 if (run.play.evaluate().isNotEmpty) {
                   run.issue('sonuç', 'tur bitince sonuç ekranı gelmedi (oyun ekranında kaldı)');
+                } else if (find.byKey(const ValueKey('rd-select-go')).evaluate().isNotEmpty) {
+                  run.issue('sonuç', 'oyun ekranı sonuçsuz kapandı (seçim sayfasına dönüldü)');
                 } else {
                   run.issue('sonuç', 'tur bitince sonuç ekranı gelmedi');
                 }
