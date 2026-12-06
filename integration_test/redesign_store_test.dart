@@ -296,6 +296,11 @@ void main() {
           if (screens[k] != 'home') {
             await tester.runAsync(() => rdDebugOpen(ctx, screens[k]));
             await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 400)));
+            // Oyun tahtası arka planda hazırlanıyorsa yükleme göstergesi kalkana dek beklenir.
+            for (var w = 0; w < 30 && find.byType(CircularProgressIndicator).evaluate().isNotEmpty; w++) {
+              await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 300)));
+              await tester.pump(const Duration(milliseconds: 100));
+            }
           }
           await _settle(tester);
           tester.takeException();
