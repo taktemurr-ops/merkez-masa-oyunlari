@@ -1,2 +1,2 @@
-PINS=studio_core=a369658,masa_motoru=29ce73e
+PINS=studio_core=d1d0945
 ONLY=
