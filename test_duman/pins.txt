@@ -1,2 +1,2 @@
 PINS=studio_core=b3424e3
-ONLY=
+ONLY=oyun-dama-cesit-kanada,oyun-dama-cesit-uluslararasi
