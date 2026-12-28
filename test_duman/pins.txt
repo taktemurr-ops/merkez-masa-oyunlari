@@ -1,2 +1,2 @@
-PINS=studio_core=b7ad3f0
-ONLY=
+PINS=studio_core=b7ad3f0,masa_motoru=e6d05b5
+ONLY=oyun-dama-cesit-kanada,oyun-dama-cesit-uluslararasi,oyun-dama

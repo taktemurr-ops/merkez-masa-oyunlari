@@ -268,7 +268,7 @@ dependency_overrides:
   masa_motoru:
     git:
       url: https://github.com/taktemurr-ops/masa-motoru
-      ref: b2a46bb3c77b45165b92e2577e9efee804472cf9
+      ref: e6d05b563cc21e53da42481f90e2950569a8fb5e
   kart_motoru:
     git:
       url: https://github.com/taktemurr-ops/kart-motoru
